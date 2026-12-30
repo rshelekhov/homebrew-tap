@@ -1,8 +1,7 @@
 # Generated from rshelekhov/lazymake/packaging/lazymake.rb.erb
 class Lazymake < Formula
-  desc "Inspect Makefiles from the command line and run targets in a terminal UI"
+  desc "Inspect Makefiles from the CLI and run targets in a terminal UI"
   homepage "https://github.com/rshelekhov/lazymake"
-  version "0.6.0"
   license "MIT"
 
   on_macos do
